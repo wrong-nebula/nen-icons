@@ -1,0 +1,57 @@
+{
+  "name": "nen-icons",
+  "version": "1.0.0",
+  "description": "256 pure monochrome icons (512 SVGs: Rounded & Sharp) for 3D, CAD, sculpting, shaders, lighting, camera, rigging, simulation, VFX, NLE, and visual software, with optional interruptible CSS micro-motion.",
+  "license": "MIT",
+  "author": "wrong.systems",
+  "homepage": "https://icons.wrong.systems",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wrong-nebula/nen-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wrong-nebula/nen-icons/issues"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "3d",
+    "cad",
+    "blender",
+    "cinema4d",
+    "vfx",
+    "nle",
+    "shaders",
+    "react",
+    "monochrome",
+    "micro-animations",
+    "wrong-systems"
+  ],
+  "files": [
+    "rounded/",
+    "sharp/",
+    "StudioIcons.tsx",
+    "studio-icons-motion.css",
+    "icons.json",
+    "catalog.json",
+    "AGENT_PROMPT.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./StudioIcons.tsx",
+    "./motion.css": "./studio-icons-motion.css",
+    "./icons.json": "./icons.json",
+    "./catalog.json": "./catalog.json",
+    "./rounded/*": "./rounded/*",
+    "./sharp/*": "./sharp/*"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

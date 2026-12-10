@@ -1,0 +1,8414 @@
+{
+  "version": 1,
+  "icons": [
+    {
+      "id": "extrude",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/extrude.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/extrude.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bevel",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bevel.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bevel.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loft",
+      "tags": [
+        "3d-modeling-cad",
+        "cad",
+        "c4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/loft.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/loft.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revolve",
+      "tags": [
+        "3d-modeling-cad",
+        "cad",
+        "c4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/revolve.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/revolve.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subdivide",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/subdivide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/subdivide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop-cut",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/loop-cut.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/loop-cut.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/mirror.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/mirror.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloner",
+      "tags": [
+        "3d-modeling-cad",
+        "cinema-4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/cloner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/cloner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "tags": [
+        "3d-modeling-cad",
+        "cad",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sweep.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sweep.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shell",
+      "tags": [
+        "3d-modeling-cad",
+        "cad",
+        "c4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/shell.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/shell.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sketch",
+      "tags": [
+        "3d-modeling-cad",
+        "cad",
+        "blender",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sketch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sketch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spin-screw",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "cad",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/spin-screw.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/spin-screw.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "array-grid",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/array-grid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/array-grid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lattice",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/lattice.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/lattice.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solidify",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "cad",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/solidify.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/solidify.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shrinkwrap",
+      "tags": [
+        "3d-modeling-cad",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/shrinkwrap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/shrinkwrap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knife",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/knife.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/knife.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knife-project",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/knife-project.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/knife-project.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inset",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/inset.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/inset.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bridge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bridge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merge-weld",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/merge-weld.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/merge-weld.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weld-distance",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/weld-distance.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/weld-distance.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smooth",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/smooth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/smooth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decimate",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/decimate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/decimate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fill-cap",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/fill-cap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/fill-cap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-slide",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/edge-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/edge-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vertex-slide",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/vertex-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/vertex-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rip-edge",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rip-edge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rip-edge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dissolve",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/dissolve.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/dissolve.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "split-mesh",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/split-mesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/split-mesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "separate",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/separate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/separate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "join-mesh",
+      "tags": [
+        "mesh-editing",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/join-mesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/join-mesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pivot-origin",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "after-effects"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pivot-origin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pivot-origin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/move.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/move.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rotate",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rotate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rotate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/scale.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/scale.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gizmo-toggle",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "unity"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/gizmo-toggle.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/gizmo-toggle.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "select-vertex",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/select-vertex.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/select-vertex.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "select-edge",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/select-edge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/select-edge.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "select-face",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/select-face.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/select-face.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "select-box",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "figma",
+        "ps"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/select-box.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/select-box.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "select-circle",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "ps"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/select-circle.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/select-circle.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "align-objects",
+      "tags": [
+        "transform-selection",
+        "figma",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/align-objects.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/align-objects.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distribute",
+      "tags": [
+        "transform-selection",
+        "figma",
+        "illustrator"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/distribute.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/distribute.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proportional-edit",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "maya",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/proportional-edit.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/proportional-edit.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnet-snap",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/magnet-snap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/magnet-snap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invert-select",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "ps",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/invert-select.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/invert-select.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flip-normals",
+      "tags": [
+        "transform-selection",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/flip-normals.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/flip-normals.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weight-paint",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/weight-paint.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/weight-paint.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-draw",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-draw.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-draw.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-grab",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-grab.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-grab.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-smooth",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-smooth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-smooth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-inflate",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-inflate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-inflate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-pinch",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-pinch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-pinch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-flatten",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-flatten.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-flatten.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clay-strips",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/clay-strips.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/clay-strips.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculpt-mask",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "zbrush"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculpt-mask.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculpt-mask.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dyntopo",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "sculpt"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/dyntopo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/dyntopo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voxel-remesh",
+      "tags": [
+        "sculpt-topology",
+        "blender",
+        "c4d",
+        "zbrush"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/voxel-remesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/voxel-remesh.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uv-unwrap",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "substance",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/uv-unwrap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/uv-unwrap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normal-map",
+      "tags": [
+        "uv-texture",
+        "substance",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/normal-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/normal-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noise-map",
+      "tags": [
+        "uv-texture",
+        "substance",
+        "c4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/noise-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/noise-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bake-texture",
+      "tags": [
+        "uv-texture",
+        "substance",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bake-texture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bake-texture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack-islands",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "rizomuv",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pack-islands.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pack-islands.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "average-islands",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "rizomuv",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/average-islands.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/average-islands.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uv-seam",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "rizomuv",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/uv-seam.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/uv-seam.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uv-pin",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "rizomuv",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/uv-pin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/uv-pin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uv-relax",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "rizomuv",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/uv-relax.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/uv-relax.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-view",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/project-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/project-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smart-uv",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/smart-uv.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/smart-uv.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checker-map",
+      "tags": [
+        "uv-texture",
+        "blender",
+        "substance",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/checker-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/checker-map.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shader-node",
+      "tags": [
+        "materials-shader-nodes",
+        "substance",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/shader-node.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/shader-node.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base-color",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/base-color.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/base-color.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roughness",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/roughness.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/roughness.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metalness",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/metalness.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/metalness.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emission",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/emission.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/emission.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opacity",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "figma",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/opacity.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/opacity.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "node-mix",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "nuke"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/node-mix.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/node-mix.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "node-add",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "nuke"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/node-add.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/node-add.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "node-multiply",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "nuke"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/node-multiply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/node-multiply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "image-texture",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "ps"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/image-texture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/image-texture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gradient",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "figma",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/gradient.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/gradient.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voronoi",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "houdini"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/voronoi.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/voronoi.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musgrave",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "substance",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/musgrave.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/musgrave.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambient-occlusion",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ambient-occlusion.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ambient-occlusion.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "displacement",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/displacement.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/displacement.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/transmission.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/transmission.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subsurface",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/subsurface.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/subsurface.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clearcoat",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/clearcoat.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/clearcoat.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anisotropy",
+      "tags": [
+        "materials-shader-nodes",
+        "openpbr",
+        "blender",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/anisotropy.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/anisotropy.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "material-preview",
+      "tags": [
+        "materials-shader-nodes",
+        "blender",
+        "c4d",
+        "unreal"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/material-preview.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/material-preview.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "area-light",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/area-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/area-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spot-light",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "c4d",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/spot-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/spot-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hdri-dome",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/hdri-dome.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/hdri-dome.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "render-region",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/render-region.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/render-region.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denoiser",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "lightroom"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/denoiser.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/denoiser.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "point-light",
+      "tags": [
+        "lighting-rendering",
+        "blender",
+        "v-ray",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/point-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/point-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sun-light",
+      "tags": [
+        "lighting-rendering",
+        "blender",
+        "v-ray",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sun-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sun-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ies-light",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "unreal"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ies-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ies-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portal-light",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "cycles",
+        "octane"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/portal-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/portal-light.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-group",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "v-ray",
+        "arnold"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/light-group.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/light-group.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume-scatter",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "v-ray",
+        "octane"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/volume-scatter.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/volume-scatter.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fog-atmosphere",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "v-ray",
+        "unreal"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/fog-atmosphere.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/fog-atmosphere.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caustics",
+      "tags": [
+        "lighting-rendering",
+        "v-ray",
+        "octane",
+        "luxcore"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/caustics.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/caustics.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion-blur",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "ae",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/motion-blur.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/motion-blur.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depth-pass",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "nuke",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/depth-pass.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/depth-pass.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normal-pass",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "nuke",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/normal-pass.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/normal-pass.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cryptomatte",
+      "tags": [
+        "lighting-rendering",
+        "nuke",
+        "cycles",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/cryptomatte.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/cryptomatte.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "render-samples",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "v-ray",
+        "octane"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/render-samples.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/render-samples.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adaptive-sampling",
+      "tags": [
+        "lighting-rendering",
+        "cycles",
+        "v-ray",
+        "arnold"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/adaptive-sampling.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/adaptive-sampling.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denoise-quality",
+      "tags": [
+        "lighting-rendering",
+        "oidn",
+        "optix",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/denoise-quality.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/denoise-quality.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "render-settings",
+      "tags": [
+        "lighting-rendering",
+        "blender",
+        "v-ray",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/render-settings.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/render-settings.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "output-image",
+      "tags": [
+        "lighting-rendering",
+        "blender",
+        "v-ray",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/output-image.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/output-image.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rendered-view",
+      "tags": [
+        "lighting-rendering",
+        "blender",
+        "c4d",
+        "unreal"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rendered-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rendered-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "render-queue",
+      "tags": [
+        "lighting-rendering",
+        "after-effects",
+        "c4d",
+        "v-ray"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/render-queue.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/render-queue.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aperture",
+      "tags": [
+        "camera-viewport",
+        "v-ray",
+        "lightroom",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/aperture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/aperture.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depth-of-field",
+      "tags": [
+        "camera-viewport",
+        "v-ray",
+        "lightroom",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/depth-of-field.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/depth-of-field.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "premiere"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/camera.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/camera.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ortho-persp",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ortho-persp.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ortho-persp.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera-view",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/camera-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/camera-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focal-length",
+      "tags": [
+        "camera-viewport",
+        "lightroom",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/focal-length.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/focal-length.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus-distance",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "lightroom"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/focus-distance.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/focus-distance.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensor-size",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "camera"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sensor-size.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sensor-size.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safe-frame",
+      "tags": [
+        "camera-viewport",
+        "premiere",
+        "ae",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/safe-frame.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/safe-frame.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp-guides",
+      "tags": [
+        "camera-viewport",
+        "lightroom",
+        "blender",
+        "fcp"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/comp-guides.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/comp-guides.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera-track",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "ae",
+        "nuke"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/camera-track.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/camera-track.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ortho-views",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ortho-views.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ortho-views.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-view",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/local-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/local-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isolate",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/isolate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/isolate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xray-mode",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/xray-mode.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/xray-mode.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overlays",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "unreal"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/overlays.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/overlays.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orbit-view",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "sculta"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/orbit-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/orbit-view.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pan-hand",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "figma",
+        "ps"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pan-hand.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pan-hand.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frame-selected",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/frame-selected.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/frame-selected.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "split-viewport",
+      "tags": [
+        "camera-viewport",
+        "blender",
+        "c4d",
+        "houdini"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/split-viewport.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/split-viewport.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keyframe",
+      "tags": [
+        "animation-rigging",
+        "after-effects",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/keyframe.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/keyframe.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graph-editor",
+      "tags": [
+        "animation-rigging",
+        "after-effects",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/graph-editor.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/graph-editor.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "ae",
+        "premiere"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/timeline.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/timeline.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dope-sheet",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/dope-sheet.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/dope-sheet.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armature",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/armature.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/armature.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-mode",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pose-mode.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pose-mode.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rig-ik",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "bonedry",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rig-ik.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rig-ik.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rig-fk",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rig-fk.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rig-fk.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pole-target",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "maya",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pole-target.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pole-target.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constraint",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/constraint.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/constraint.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "driver",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "houdini"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/driver.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/driver.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shape-key",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/shape-key.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/shape-key.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nla-tracks",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "maya",
+        "motion"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nla-tracks.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nla-tracks.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bake-anim",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "c4d",
+        "maya"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bake-anim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bake-anim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-library",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "maya",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pose-library.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pose-library.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mirror-pose",
+      "tags": [
+        "animation-rigging",
+        "blender",
+        "maya",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/mirror-pose.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/mirror-pose.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "tags": [
+        "simulation-vfx",
+        "c4d",
+        "after-effects",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/particles.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/particles.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-matte",
+      "tags": [
+        "simulation-vfx",
+        "after-effects",
+        "premiere"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/track-matte.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/track-matte.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onion-skin",
+      "tags": [
+        "simulation-vfx",
+        "after-effects",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/onion-skin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/onion-skin.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rigid-body",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "c4d",
+        "houdini"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rigid-body.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rigid-body.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloth",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "marvelous",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/cloth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/cloth.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluid",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "houdini",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/fluid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/fluid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smoke-fire",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "houdini",
+        "embergen"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/smoke-fire.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/smoke-fire.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "force-field",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "houdini",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/force-field.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/force-field.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collision",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "houdini",
+        "unity"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/collision.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/collision.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sim-cache",
+      "tags": [
+        "simulation-vfx",
+        "houdini",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sim-cache.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sim-cache.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bake-sim",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "houdini",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bake-sim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bake-sim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glare",
+      "tags": [
+        "simulation-vfx",
+        "blender",
+        "nuke",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/glare.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/glare.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defocus",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "blender",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/defocus.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/defocus.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vector-blur",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "blender",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/vector-blur.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/vector-blur.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chroma-key",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "ae",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/chroma-key.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/chroma-key.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vfx-tracker",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "ae",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/vfx-tracker.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/vfx-tracker.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stabilize",
+      "tags": [
+        "simulation-vfx",
+        "ae",
+        "premiere",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/stabilize.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/stabilize.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roto",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "ae",
+        "silhouette"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/roto.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/roto.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premultiply",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "ae",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/premultiply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/premultiply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alpha-over",
+      "tags": [
+        "simulation-vfx",
+        "nuke",
+        "blender",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/alpha-over.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/alpha-over.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curves-tone",
+      "tags": [
+        "video-nle-editing",
+        "lightroom",
+        "photoshop",
+        "premiere"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/curves-tone.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/curves-tone.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color-wheels",
+      "tags": [
+        "video-nle-editing",
+        "lightroom",
+        "premiere",
+        "fcp"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/color-wheels.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/color-wheels.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "razor-blade",
+      "tags": [
+        "video-nle-editing",
+        "premiere-pro",
+        "final-cut-pro"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/razor-blade.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/razor-blade.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ripple-trim",
+      "tags": [
+        "video-nle-editing",
+        "premiere-pro",
+        "final-cut-pro"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ripple-trim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ripple-trim.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playhead",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "after-effects"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/playhead.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/playhead.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waveform",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "final-cut-pro",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/waveform.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/waveform.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/transition.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/transition.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed-remap",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "ae",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/speed-remap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/speed-remap.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nest-clip",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nest-clip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nest-clip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-slip",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-slip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-slip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-slide",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-slide.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roll-edit",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/roll-edit.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/roll-edit.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-lift",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "avid"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-lift.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-lift.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-extract",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "avid"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-extract.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-extract.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-overwrite",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-overwrite.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-overwrite.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-insert",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/nle-insert.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/nle-insert.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multicam",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/multicam.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/multicam.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video-scopes",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "davinci",
+        "fcp"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/video-scopes.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/video-scopes.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media-proxy",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "fcp",
+        "davinci"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/media-proxy.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/media-proxy.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conform",
+      "tags": [
+        "video-nle-editing",
+        "davinci",
+        "premiere",
+        "nuke"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/conform.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/conform.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "ae",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/play.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/play.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "ae",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pause.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pause.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop-playback",
+      "tags": [
+        "video-nle-editing",
+        "blender",
+        "ae",
+        "premiere"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/loop-playback.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/loop-playback.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline-marker",
+      "tags": [
+        "video-nle-editing",
+        "premiere",
+        "davinci",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/timeline-marker.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/timeline-marker.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pen-tool",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "illustrator",
+        "vector"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pen-tool.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pen-tool.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boolean-union",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "cad",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/boolean-union.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/boolean-union.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boolean-subtract",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "cad",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/boolean-subtract.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/boolean-subtract.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frame-artboard",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "photoshop"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/frame-artboard.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/frame-artboard.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-layout",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/auto-layout.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/auto-layout.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "component",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/component.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/component.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mask-clip",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "photoshop",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/mask-clip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/mask-clip.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snap-grid",
+      "tags": [
+        "2d-vector-photo-ui",
+        "blender",
+        "figma",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/snap-grid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/snap-grid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "histogram",
+      "tags": [
+        "2d-vector-photo-ui",
+        "lightroom",
+        "photoshop",
+        "substance"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/histogram.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/histogram.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyedropper",
+      "tags": [
+        "2d-vector-photo-ui",
+        "photoshop",
+        "figma",
+        "lightroom"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/eyedropper.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/eyedropper.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lasso-select",
+      "tags": [
+        "2d-vector-photo-ui",
+        "photoshop",
+        "blender"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/lasso-select.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/lasso-select.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic-wand",
+      "tags": [
+        "2d-vector-photo-ui",
+        "photoshop",
+        "after-effects"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/magic-wand.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/magic-wand.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clone-stamp",
+      "tags": [
+        "2d-vector-photo-ui",
+        "photoshop",
+        "lightroom"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/clone-stamp.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/clone-stamp.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "healing-patch",
+      "tags": [
+        "2d-vector-photo-ui",
+        "photoshop",
+        "lightroom"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/healing-patch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/healing-patch.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathfinder",
+      "tags": [
+        "2d-vector-photo-ui",
+        "illustrator",
+        "figma",
+        "clipen"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/pathfinder.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/pathfinder.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offset-path",
+      "tags": [
+        "2d-vector-photo-ui",
+        "illustrator",
+        "clipen",
+        "cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/offset-path.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/offset-path.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simplify-path",
+      "tags": [
+        "2d-vector-photo-ui",
+        "illustrator",
+        "figma",
+        "clipen"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/simplify-path.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/simplify-path.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "join-paths",
+      "tags": [
+        "2d-vector-photo-ui",
+        "illustrator",
+        "figma",
+        "clipen"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/join-paths.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/join-paths.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-type",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "photoshop",
+        "ae"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/text-type.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/text-type.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout-constraints",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "ui-design"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/layout-constraints.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/layout-constraints.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "variants",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "design-systems"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/variants.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/variants.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prototype",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "prototyping"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/prototype.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/prototype.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/group.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/group.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ungroup",
+      "tags": [
+        "2d-vector-photo-ui",
+        "figma",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/ungroup.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/ungroup.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/undo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/undo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redo",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/redo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/redo.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/save.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/save.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/export.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/export.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "import",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/import.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/import.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duplicate",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/duplicate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/duplicate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delete",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/delete.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/delete.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visibility",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/visibility.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/visibility.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lock",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/lock.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/lock.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/search.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/search.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "tags": [
+        "general-utility",
+        "universal",
+        "outliner",
+        "data"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/filter.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/filter.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "tags": [
+        "general-utility",
+        "universal",
+        "outliner",
+        "data"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sort.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sort.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preferences",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/preferences.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/preferences.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotkeys",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/hotkeys.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/hotkeys.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "tags": [
+        "general-utility",
+        "cad",
+        "blender",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/measure.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/measure.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "annotate",
+      "tags": [
+        "general-utility",
+        "blender",
+        "figma",
+        "review"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/annotate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/annotate.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bookmark",
+      "tags": [
+        "general-utility",
+        "universal",
+        "browser",
+        "dcc"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bookmark.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bookmark.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection",
+      "tags": [
+        "general-utility",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/collection.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/collection.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outliner",
+      "tags": [
+        "general-utility",
+        "blender",
+        "maya",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/outliner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/outliner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "properties",
+      "tags": [
+        "general-utility",
+        "blender",
+        "c4d",
+        "figma"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/properties.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/properties.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modifier-stack",
+      "tags": [
+        "general-utility",
+        "blender",
+        "c4d",
+        "3ds-max"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/modifier-stack.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/modifier-stack.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multires",
+      "tags": [
+        "general-utility",
+        "blender",
+        "zbrush",
+        "mudbox"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/multires.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/multires.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "tags": [
+        "general-utility",
+        "universal",
+        "blender",
+        "c4d"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/apply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/apply.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tags": [
+        "general-utility",
+        "universal",
+        "dcc",
+        "editor"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/clear.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/clear.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sculta",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "sculta",
+        "nen",
+        "3d-cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sculta.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sculta.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hullyeah",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "hullyeah",
+        "nen",
+        "physics"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/hullyeah.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/hullyeah.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonedry",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "bonedry",
+        "nen",
+        "rigging"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/bonedry.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/bonedry.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jolteon",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "jolteon",
+        "nen",
+        "openpbr"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/jolteon.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/jolteon.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rootcause",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "rootcause",
+        "procedural-worlds"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/rootcause.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/rootcause.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clipen",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "clipen",
+        "2d-vector-cad"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/clipen.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/clipen.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planner",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "goal-planner",
+        "nen-subgraph"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/planner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/planner.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solid",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "wrong.systems",
+        "nen-viewport"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/solid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/solid.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wireframe",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "wrong.systems",
+        "nen-viewport"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/wireframe.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/wireframe.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "splat",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "sillage",
+        "nen",
+        "3dgs"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/splat.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/splat.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sdf",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "fast-sdf-ao",
+        "nen-viewport"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/sdf.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/sdf.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-body",
+      "tags": [
+        "wrong.systems-nen-stack",
+        "tiny-nedo",
+        "nen-physics"
+      ],
+      "variants": [
+        {
+          "size": 24,
+          "style": "rounded",
+          "file": "rounded/soft-body.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        },
+        {
+          "size": 24,
+          "style": "sharp",
+          "file": "sharp/soft-body.svg",
+          "use_sizes": [
+            12,
+            16,
+            20,
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}
